@@ -1,6 +1,6 @@
 # Warzone Football
 
-Top-down arcade football with power-ups (freeze rays, force fields, bombs, homing rockets, rocket boosters), playable solo against the CPU or online against a friend.
+3D arcade football under stadium lights (Three.js), with power-ups (freeze rays, force fields, bombs, homing rockets, rocket boosters), playable solo against the CPU or online against a friend.
 
 **Play:** https://nasoteisoy.github.io/warzonefootball/
 
